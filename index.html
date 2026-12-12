@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>King-Mark Gohla — Brand Designer · Royal Designs</title>
+<meta name="description" content="Brand identity, graphic design and UI for ambitious companies. Feroq, viaping, RETRAM, Skaleway, SkaleTrade and more. 30+ brand projects, 5+ years. Moscow, working worldwide.">
+<meta property="og:title" content="King-Mark Gohla — Brand Designer">
+<meta property="og:description" content="Identities that look expensive and hold up everywhere.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0a09">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a09'/%3E%3Ctext x='16' y='22' font-size='15' text-anchor='middle' fill='%23c9a961' font-family='Arial,sans-serif' font-weight='600'%3ERD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a09;--panel:#121211;--line:#262624;--ink:#f2f0ea;--mute:#96948d;--gold:#c9a961;--sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+nav{position:fixed;inset:0 0 auto;z-index:20;background:rgba(10,10,9,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:66px}
+.brand{font-weight:600;letter-spacing:.02em}
+nav ul{display:flex;gap:30px;list-style:none;font-size:14px;color:var(--mute)}nav ul a:hover{color:var(--ink)}
+.menu{display:none;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:130px 0 0}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:99px;padding:7px 16px;font-size:13px;color:var(--mute)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#5fd38d;box-shadow:0 0 0 4px rgba(95,211,141,.18)}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;margin-bottom:40px}
+h1{font-weight:500;font-size:clamp(54px,11.5vw,170px);line-height:.9;letter-spacing:-.045em;text-transform:uppercase}
+h1 span{display:block;font-weight:300;color:var(--gold);font-size:.42em;letter-spacing:-.02em;text-transform:none;margin-top:.25em}
+.lead{max-width:58ch;color:var(--mute);font-size:19px;margin:36px 0 56px}
+.ticker{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:18px 0}
+.ticker div{display:inline-block;animation:tk 38s linear infinite;font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.ticker b{color:var(--gold);font-weight:400;margin:0 26px}
+@keyframes tk{to{transform:translateX(-50%)}}
+section{padding:120px 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:64px;align-items:end}
+h2{font-weight:500;font-size:clamp(34px,5vw,64px);line-height:1.02;letter-spacing:-.03em}
+.sh p{color:var(--mute);max-width:46ch}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:56px 28px}
+.proj{cursor:pointer;display:block;text-align:left;width:100%}
+.proj:nth-child(1){grid-column:1/-1}
+.thumb{position:relative;aspect-ratio:16/10;background:var(--panel);border:1px solid var(--line);overflow:hidden;display:grid;place-items:center;transition:border-color .3s}
+.proj:nth-child(1) .thumb{aspect-ratio:21/9}
+.proj:hover .thumb{border-color:var(--gold)}
+.thumb .ph{font-weight:500;font-size:clamp(34px,5vw,72px);letter-spacing:-.04em;color:#2c2c29;text-transform:uppercase;text-align:center;padding:20px}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.proj:hover .thumb img{transform:scale(1.03)}
+.row{display:flex;gap:18px;margin-top:20px;align-items:baseline}
+.row .mono{min-width:30px}
+.proj h3{font-weight:500;font-size:30px;letter-spacing:-.02em;line-height:1.1}
+.proj small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:6px 0 10px}
+.proj p{color:var(--mute);font-size:15px;max-width:52ch}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.tags span{border:1px solid var(--line);padding:3px 11px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);border-radius:99px;font-family:var(--mono)}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:start}
+.portrait{position:relative;aspect-ratio:4/5;background:var(--panel);border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.portrait b{font-size:96px;font-weight:300;color:#2c2c29;letter-spacing:-.05em}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.about h2 em{font-style:normal;color:var(--gold)}
+.about p{color:var(--mute);margin-top:22px;max-width:60ch}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px;border-top:1px solid var(--line)}
+.stats div{padding:26px 0}.stats b{display:block;font-weight:300;font-size:56px;line-height:1;letter-spacing:-.04em}
+.stats span{font-size:13px;color:var(--mute)}
+details{border-top:1px solid var(--line);padding:30px 0}details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;gap:28px;align-items:baseline}summary::-webkit-details-marker{display:none}
+summary h3{font-weight:500;font-size:clamp(26px,3.4vw,42px);letter-spacing:-.025em;flex:1}
+summary::after{content:'+';font-size:30px;color:var(--gold);font-weight:300}details[open] summary::after{content:'–'}
+details p{color:var(--mute);margin:16px 0 0 58px;max-width:62ch}
+.jr{display:grid;grid-template-columns:200px 1fr;gap:36px;padding:30px 0;border-top:1px solid var(--line)}
+.jr h3{font-weight:500;font-size:22px;letter-spacing:-.01em}.jr p{color:var(--mute);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:20px}
+.steps div{background:var(--bg);padding:30px 22px}.steps h3{font-weight:500;font-size:20px;margin:12px 0 8px}.steps p{font-size:14px;color:var(--mute)}
+.contact{text-align:center;border-top:1px solid var(--line)}
+.contact h2{font-size:clamp(40px,8vw,112px);line-height:.95;max-width:12ch;margin:22px auto 30px}
+.cta{display:inline-block;background:var(--gold);color:#0a0a09;padding:17px 34px;font-weight:500;border:1px solid var(--gold);transition:.2s}.cta:hover{background:transparent;color:var(--gold)}
+.mail{display:block;margin-top:30px;font-size:clamp(20px,3vw,34px);color:var(--gold)}
+.els{display:flex;justify-content:center;gap:28px;margin-top:40px;color:var(--mute);font-size:14px}.els a:hover{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:13px;color:var(--mute)}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+dialog{border:0;background:var(--bg);color:var(--ink);width:min(1100px,94vw);max-height:92vh;margin:auto;padding:0;overflow:auto;border:1px solid var(--line)}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+.dh{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:18px 32px;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+.db{padding:44px 32px 56px}.db h2{font-size:clamp(40px,6vw,76px)}
+.cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;margin:44px 0}
+.cols h4{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}.cols p{color:var(--mute);font-size:15px}
+.sw{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:34px}.sw div{width:130px;height:92px;border:1px solid var(--line);padding:10px;display:flex;flex-direction:column;justify-content:flex-end;font-family:var(--mono);font-size:11px}
+.gal{display:grid;gap:20px}.gal img{width:100%;display:block;border:1px solid var(--line)}
+.nav2{display:flex;justify-content:space-between;margin-top:44px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}.nav2 button:hover{color:var(--gold)}
+@media(max-width:860px){.menu{display:block}nav ul{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;background:var(--bg);padding:20px 28px;gap:18px;border-bottom:1px solid var(--line)}nav ul.open{display:flex}
+.work,.about,.sh,.cols,.jr{grid-template-columns:1fr}.proj:nth-child(1) .thumb{aspect-ratio:16/10}.steps{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}details p{margin-left:0}section{padding:80px 0}.portrait{max-width:380px}}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="brand" href="#top">King-Mark Gohla</a>
+<ul id="nl"><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#journey">Journey</a></li><li><a href="#contact">Let’s talk</a></li></ul>
+<button class="menu" id="mb" aria-label="Menu">Menu</button></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="meta"><span class="pill"><i></i>Available for 2026 projects</span><span class="mono">Brand · Graphic · UI/UX &nbsp;—&nbsp; Est. 2019 · 5+ Years</span></div>
+<h1>King-Mark<br>Gohla<span>brand designer — identities that look expensive and hold up everywhere.</span></h1>
+<p class="lead">I build complete brand systems — logo, color, typography, guidelines and the applications that carry them — for startups and growing companies that want to be taken seriously from day one.</p>
+</div>
+<div class="ticker" aria-hidden="true"><div id="tk"></div></div></header>
+
+<section id="work"><div class="wrap">
+<div class="sh"><div><p class="mono">Selected work</p><h2>Featured projects</h2></div><p>Identities, systems and products, each built to be remembered, not just seen. Open any project for the full story.</p></div>
+<div class="work" id="wl"></div></div></section>
+
+<section id="about" style="background:var(--panel);border-block:1px solid var(--line)"><div class="wrap about">
+<div class="portrait"><b>KM</b><img src="assets/portrait.jpg" alt="Portrait of King-Mark Gohla" onerror="this.remove()"></div>
+<div><p class="mono">About</p>
+<h2 style="margin-top:14px">I don’t just make things look good. <em>I make them hold up.</em></h2>
+<p>I’m King-Mark Gohla, a brand and digital designer based in Moscow, originally from Cameroon. For over five years I’ve helped founders and studios build identities for fintech, logistics, fashion and entertainment, working with Sebavision, TiC Foundation, Skaleway and Open Dreams alongside my own studio, Royal Designs.</p>
+<p>I study computer science at Moscow Power Engineering Institute, and it shows in the work: constructed geometry, tidy grids, and files that are organized and ready to use. I work in English, French and Russian.</p>
+<div class="stats"><div><b>5+</b><span>Years designing</span></div><div><b>30+</b><span>Brand projects</span></div><div><b>10+</b><span>Startups supported</span></div><div><b>20+</b><span>Designers mentored</span></div></div>
+</div></div></section>
+
+<section id="services"><div class="wrap">
+<div class="sh"><div><p class="mono">Services</p><h2>Capabilities</h2></div><p>Four disciplines, one integrated practice. Tap to expand.</p></div>
+<details open><summary><span class="mono">01</span><h3>Brand Identity</h3></summary><p>Strategic, memorable identities: logotype and mark systems, color, typography, patterns, icons, art direction and full brand guidelines — everything a brand needs to show up consistently and confidently.</p></details>
+<details><summary><span class="mono">02</span><h3>Graphic Design</h3></summary><p>Campaign visuals, social content, print, flyers, posters and book covers that communicate clearly and look premium.</p></details>
+<details><summary><span class="mono">03</span><h3>UI/UX &amp; Digital</h3></summary><p>Clean, intuitive product and web interfaces, from dashboards and alerts to sign-in flows, designed to match the brand they live in.</p></details>
+<details><summary><span class="mono">04</span><h3>Creative Direction</h3></summary><p>Consistent, meaningful creative systems across every touchpoint, so the brand still looks like itself a year from now.</p></details>
+</div></section>
+
+<section id="journey" style="background:var(--panel);border-block:1px solid var(--line)"><div class="wrap">
+<div class="sh"><div><p class="mono">Journey</p><h2>The path so far</h2></div><p>Selected experience.</p></div>
+<div class="jr"><span class="mono">2020 — Now</span><div><h3>Royal Designs · Independent</h3><p>Brand identity, graphic design and UI for founders, startups and agencies.</p></div></div>
+<div class="jr"><span class="mono">2023 — 2026</span><div><h3>TiC Foundation · Skaleway</h3><p>Senior graphic and brand designer for a startup accelerator, plus brand and UI work for Skaleway including SkaleTrade.</p></div></div>
+<div class="jr"><span class="mono">2024 — 2026</span><div><h3>Sebavision Entertainment · Open Dreams</h3><p>Senior graphic designer: complete visual rebrand, event branding, marketing and social assets.</p></div></div>
+<div class="jr"><span class="mono">2025</span><div><h3>Avocado Health · Dio Vede · Wisecool</h3><p>Graphic design and brand identity for health, luxury fashion and consumer brands.</p></div></div>
+<div style="margin-top:80px"><p class="mono">Process</p><h2 style="margin-top:12px">How I work</h2></div>
+<div class="steps">
+<div><span class="mono">01</span><h3>Discover</h3><p>Understand the problem, audience and market.</p></div>
+<div><span class="mono">02</span><h3>Define</h3><p>Set a clear strategic and creative direction.</p></div>
+<div><span class="mono">03</span><h3>Design</h3><p>Develop distinct concepts and choose one on strategy.</p></div>
+<div><span class="mono">04</span><h3>Refine</h3><p>Perfect the details and build the full system.</p></div>
+<div><span class="mono">05</span><h3>Deliver</h3><p>Production-ready files, guidelines and applications.</p></div>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<p class="mono">Contact</p><h2>Have a project worth remembering?</h2>
+<a class="cta" href="mailto:royaldesigns104@gmail.com?subject=Project%20enquiry&body=Company%3A%0AWhat%20I%20need%3A%0ATimeline%3A%0ABudget%20range%3A">Start a conversation</a>
+<a class="mail" href="mailto:royaldesigns104@gmail.com">royaldesigns104@gmail.com</a>
+<div class="els"><span class="mono">Elsewhere</span><a href="https://instagram.com/royal_designs25" rel="noopener" target="_blank">Instagram</a></div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 King-Mark Gohla · Royal Designs</span><span id="clk">Moscow</span></div></footer>
+
+<dialog id="dlg"><div class="dh"><span class="mono" id="dk"></span><button class="mono" id="dx">Close ✕</button></div><div class="db" id="dbody"></div></dialog>
+
+<script>
+const P=[
+{s:'feroq',t:'Feroq',k:'Brand identity',l:'A complete identity system, from app icon to stationery.',
+ c:'A new brand needed one mark that works from a favicon to signage, plus a system a team can apply without guesswork.',
+ a:'A black F lettermark set inside a ring of twelve radiating bars, constructed on a strict geometric grid. Typography is IBM Plex Sans with IBM Plex Mono for technical detail. Colorways are named Tide and Ember.',
+ d:'Logo in horizontal, stacked, wordmark and seal versions across primary, mono and reversed colorways; patterns; icon set; product, digital and stationery applications; font pack; brand guidelines PDF. All assets as SVG and PNG.',
+ tags:['Logo','System','Guidelines','Patterns','Icons']},
+{s:'viaping',t:'viaping',k:'Brand identity · Logistics tech',l:'“Every mile, a ping.” Parcel status notifications for shipping agencies.',
+ c:'Shipping agencies needed a brand that reads as reliable and instant, and works inside notifications and small screens.',
+ a:'A signal-led identity built around the idea of a ping, with a warm Paper background, strong Ink type and a Signal Coral accent. Poppins for communication, Liberation Mono for tracking IDs.',
+ d:'Logo, 29-page brand guidelines (v1.0), color and type system, and applications for notification-led products.',
+ sw:[['Ink','#111111'],['Signal Coral','#FF5A4E'],['Paper','#FAF7F2']],tags:['Logo','Guidelines','Fintech-grade clarity']},
+{s:'urban-fits',t:'Urban Fits',k:'Logo & identity',l:'A logo package built to work in every format.',
+ c:'A brand needed a mark that holds up across print, screens and merchandise.',
+ a:'A clean, reproducible logo designed to read at any size and on any background.',
+ d:'Full logo package in SVG and PNG variations.',tags:['Logo','Brand assets']},
+{s:'retram',t:'RETRAM LTD',k:'Brand identity · Procurement, logistics & trade',l:'Five premium lettermark concepts for a global trading company.',
+ c:'A procurement, logistics and trading company needed to look as established as its biggest international competitors.',
+ a:'Five distinct R-lettermark concepts, each benchmarked against the identity work of leading global studios before presentation, so the choice was made on strategy and craft.',
+ d:'Complete SVG brand system with concept variants, mockups, a color palette and a typography system.',tags:['Logo','Brand system','B2B']},
+{s:'dio-vede',t:'Dio Vede',k:'Brand identity · Luxury fashion',l:'A luxury clothing identity built on authority, wholeness and clarity.',
+ c:'A clothing brand for people who move with purpose needed elegance without noise.',
+ a:'A crown, circle and diamond form symbolizing authority, wholeness and clarity. Clean geometry and a strict black-and-white palette give it a bold, refined, premium voice.',
+ d:'Logo, identity presentation and brand applications.',sw:[['Black','#000000'],['White','#FFFFFF']],tags:['Logo','Luxury','Fashion']},
+{s:'skaleway',t:'Skaleway',k:'Brand identity · Digital creative',l:'Scalable solutions, delivered your way.',
+ c:'A digital creative brand needed an identity that signals innovation and user-centric design with confidence.',
+ a:'A custom logotype with a signature dot, and an S-plus-dot submark used as a graphic element across print and web. Orange on black, set in Gilroy.',
+ d:'Brand identity style guide: concept, logo usage, clear space, color variations, color palette, print typography, graphic elements and stationery.',
+ sw:[['Orange','#ed742e'],['Black','#0a0a0a'],['Dark grey','#474747'],['White','#ffffff']],tags:['Logo','Style guide','Stationery']},
+{s:'skaletrade',t:'SkaleTrade',k:'Brand identity & UI · Fintech',l:'Real-time alerts for crypto and forex traders.',
+ c:'A trading alert platform needed to feel precise, reliable and fast for traders in emerging markets.',
+ a:'A bold geometric mark built from two structured forms, with sharp angles that suggest speed and precision. Black, off-white and electric blue, set in Gilroy.',
+ d:'Brand identity and guidelines, plus web app UI: alerts dashboard, account and billing, notification settings and sign-in.',
+ sw:[['Blackout','#000000'],['Off-white','#f5f7fa'],['Blue','#2f6bff']],tags:['Identity','UI design','Fintech']}];
+const $=id=>document.getElementById(id);
+$('wl').innerHTML=P.map((p,i)=>`<button class="proj" data-i="${i}"><div class="thumb"><span class="ph">${p.t}</span><img src="assets/${p.s}/cover.jpg" alt="${p.t} by Royal Designs" loading="lazy" onerror="this.remove()"></div>
+<div class="row"><span class="mono">0${i+1}</span><div><h3>${p.t}</h3><small>${p.k}</small><p>${p.l}</p><div class="tags">${p.tags.map(x=>`<span>${x}</span>`).join('')}</div></div></div></button>`).join('');
+const dlg=$('dlg');let cur=0;
+function open(i){cur=(i+P.length)%P.length;const p=P[cur];$('dk').textContent=`0${cur+1} / 0${P.length} — ${p.k}`;
+$('dbody').innerHTML=`<h2>${p.t}</h2><p style="color:var(--mute);margin-top:14px;font-size:19px">${p.l}</p>
+<div class="cols"><div><h4>Challenge</h4><p>${p.c}</p></div><div><h4>Approach</h4><p>${p.a}</p></div><div><h4>Delivered</h4><p>${p.d}</p></div></div>
+${p.sw?`<div class="sw">${p.sw.map(([n,h])=>`<div style="background:${h};color:${parseInt(h.slice(1,3),16)*.3+parseInt(h.slice(3,5),16)*.6+parseInt(h.slice(5,7),16)*.1>150?'#111':'#fff'}"><b>${n}</b>${h.toUpperCase()}</div>`).join('')}</div>`:''}
+<div class="gal">${[1,2,3,4,5,6].map(n=>`<img src="assets/${p.s}/${n}.jpg" alt="${p.t} project image ${n}" loading="lazy" onerror="this.remove()">`).join('')}</div>
+<div class="nav2"><button onclick="openP(${cur-1})">← ${P[(cur+P.length-1)%P.length].t}</button><button onclick="openP(${cur+1})">${P[(cur+1)%P.length].t} →</button></div>`;
+if(!dlg.open)dlg.showModal();dlg.scrollTop=0;history.replaceState(null,'','#'+p.s)}
+window.openP=open;
+$('wl').addEventListener('click',e=>{const b=e.target.closest('.proj');if(b)open(+b.dataset.i)});
+$('dx').onclick=()=>dlg.close();dlg.addEventListener('close',()=>history.replaceState(null,'','#work'));
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+const h=location.hash.slice(1),hi=P.findIndex(p=>p.s===h);if(hi>-1)open(hi);
+$('mb').onclick=()=>$('nl').classList.toggle('open');$('nl').onclick=()=>$('nl').classList.remove('open');
+const w='<span>Designing brands people remember</span><b>✦</b><span>Brand</span><b>✦</b><span>Graphic</span><b>✦</b><span>UI/UX</span><b>✦</b><span>Creative direction</span><b>✦</b>';
+$('tk').innerHTML=w.repeat(4);
+function clock(){try{$('clk').textContent='Moscow — '+new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/Moscow',hour:'2-digit',minute:'2-digit'})}catch(e){}}clock();setInterval(clock,30000);
+</script>
+</body>
+</html>
